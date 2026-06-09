@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Cloud Database</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Cloud Database</h1>
+
+    <div class="form-box">
+        <h2>Thêm Sinh Viên</h2>
+
+        <input type="text" id="full_name" placeholder="Họ và tên">
+
+        <input type="text" id="student_code" placeholder="Mã sinh viên">
+
+        <input type="text" id="class_name" placeholder="Tên lớp">
+
+        <button onclick="addStudent()">Thêm Sinh Viên</button>
+    </div>
+
+    <div class="table-box">
+        <h2>Danh Sách Sinh Viên</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Họ tên</th>
+                    <th>Mã SV</th>
+                    <th>Lớp</th>
+                    <th>Ngày tạo</th>
+                    <th>Xóa</th>
+                </tr>
+            </thead>
+
+            <tbody id="student-list">
+
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
